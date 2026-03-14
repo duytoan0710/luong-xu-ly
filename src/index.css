@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer components {
+  .col-header {
+    font-family: 'Georgia', serif;
+    font-style: italic;
+    font-size: 11px;
+    opacity: 0.5;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+}
